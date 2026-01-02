@@ -5,7 +5,7 @@ torchvision==0.15.2
 
 # ONNX dependencies
 onnx>=1.14.0
-onnxruntime>=1.15.0
+onnxruntime==1.16.3
 
 # Image processing
 opencv-python>=4.8.0
