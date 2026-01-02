@@ -1,0 +1,36 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Model files
+*.pt
+*.onnx
+*.pth
+
+# Output files
+outputs/
+results/
+*.jpg
+*.png
+*.jpeg
+!sample_image.jpg
+
+# OS
+.DS_Store
+Thumbs.db
+
